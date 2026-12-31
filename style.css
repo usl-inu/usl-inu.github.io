@@ -226,3 +226,69 @@ small b {
   margin-bottom: 12px;
   border-radius: 6px;
 }
+
+/* members page */
+.profile {
+  width: 180px;
+  height: 240px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.cv h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: var(--blue);
+}
+
+.cv p {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  margin: 0 0 12px;
+}
+
+.cv p + h3 {
+  margin-top: 28px;
+}
+
+.students {
+  grid-column: 1 / -1;
+  padding-top: 40px;
+  border-top: 1px solid #dfe2e6;
+}
+
+#students {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 28px 24px;
+}
+
+#students h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+#students img {
+  width: 150px;
+  height: 200px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.buttons a {
+  padding: 6px 14px;
+  border: 1px solid var(--blue);
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.buttons a:hover {
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+}
