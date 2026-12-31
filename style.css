@@ -11,10 +11,11 @@ body {
   word-break: keep-all;
 }
 
+/* blue band */
 header {
   background: var(--blue);
   color: white;
-  padding: 56px 6%;
+  padding: 24px 6% 56px;
 }
 
 h1 {
@@ -29,6 +30,31 @@ header p {
   font-size: 18px;
 }
 
+/* menu and logo */
+nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 32px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-right: auto;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo span {
+  padding-left: 14px;
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+  line-height: 1.2;
+}
+
+/* images */
 img {
   display: block;
   width: 100%;
@@ -37,6 +63,12 @@ img {
   object-position: 50% 78%;
 }
 
+.logo img {
+  width: auto;
+  height: 36px;
+}
+
+/* main parts */
 main {
   display: grid;
   grid-template-columns: 1fr 1.7fr;
@@ -61,6 +93,13 @@ small {
   color: #5b616b;
 }
 
+.en {
+  margin-left: 6px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #5b616b;
+  
+/* link */
 a {
   color: var(--blue);
   text-decoration: none;
@@ -69,3 +108,8 @@ a {
 a:hover {
   text-decoration: underline;
 }
+
+nav a {
+  color: white;
+}
+  
