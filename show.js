@@ -27,17 +27,25 @@ if (recent) {
   ).join("");
 }
 
-/* Publications */
-const papers = document.querySelector("#papers");
-if (papers) {
-  const years = [...new Set(PAPERS.map(p => p.year))];
-  papers.innerHTML = years.map(y =>
-    `<section class="year"><h2>${y}</h2><div>` +
-    PAPERS.filter(p => p.year === y).map(p =>
+/* Publications: at INU / before INU, then by year */
+function paperList(list) {
+  const years = [...new Set(list.map(p => p.year))];
+  return years.map(y =>
+    `<section class="year"><h3>${y}</h3><div>` +
+    list.filter(p => p.year === y).map(p =>
       `<p><a href="${p.link}">${p.title}</a>
        <small>${bold(p.authors)}</small>
        <small>${p.journal}${p.note ? ` <b>${p.note}</b>` : ""}</small></p>`
     ).join("") +
     `</div></section>`
   ).join("");
+}
+
+const isBefore = p => p.year < 2025 || p.before;
+
+const papers = document.querySelector("#papers");
+if (papers) {
+  papers.innerHTML =
+    `<h2>At INU</h2>` + paperList(PAPERS.filter(p => !isBefore(p))) +
+    `<h2>Before INU</h2>` + paperList(PAPERS.filter(isBefore));
 }
