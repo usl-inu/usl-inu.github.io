@@ -194,3 +194,35 @@ a:hover {
 small b {
   color: #1c1f24;
 }
+
+/* news page */
+#allnews {
+  grid-column: 1 / -1;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  padding: 24px 0 8px;
+  border-top: 1px solid #dfe2e6;
+}
+
+.item h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.photos img {
+  width: auto;
+  max-width: 100%;
+  height: 220px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
