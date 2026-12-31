@@ -49,3 +49,17 @@ if (papers) {
     `<h2>At INU</h2>` + paperList(PAPERS.filter(p => !isBefore(p))) +
     `<h2>Before INU</h2>` + paperList(PAPERS.filter(isBefore));
 }
+
+/* News page: photos are optional */
+const allnews = document.querySelector("#allnews");
+if (allnews) {
+  allnews.innerHTML = NEWS.map(n => {
+    const photos = (n.photos || []).map(f =>
+      `<a href="img/${f}"><img src="img/${f}" alt="${n.date}"></a>`
+    ).join("");
+    return `<section class="item"><h3>${n.date}</h3><div>
+      <p>${n.text}</p>
+      <div class="photos">${photos}</div>
+    </div></section>`;
+  }).join("");
+}
