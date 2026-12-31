@@ -1,5 +1,6 @@
 /* Menu */
 const MENU = [
+  { name: "News", link: "/news" },
   { name: "Publications", link: "/publications" },
   { name: "Contact", link: "/contact" }
 ];
@@ -9,10 +10,18 @@ const LAB = ["Changmin Lee", "Hyejeong Park"];
 
 /* News */
 const NEWS = [
-  { date: "2026.05.14", text: "2026 ALTA 학회 출장 및 포스터 발표" },
+  {
+    date: "2026.05.06–09",
+    text: "2026 ALTA 학회 출장 및 포스터 발표 <b>(박혜정 학생 우수포스터상 수상)</b>",
+    photos: ["alta1.jpg", "alta2.jpg", "alta3.jpg", "alta4.jpg", "alta5.jpg"]
+  },
   { date: "2026.05.01", text: "신입 학부 연구생: 고승우, 곽재원, 채현지" },
-  { date: "2026.01.12", text: "펨토초 심포지엄 및 충북대학교 출장" },
-  { date: "2025.08.05", text: "포항 출장" },
+  { date: "2026.01.12–15", text: "펨토초 심포지엄 및 충북대학교 출장" },
+  {
+    date: "2025.07.28–30",
+    text: "포항 출장",
+    photos: ["pohang1.jpg"]
+  },
   { date: "2025.07", text: "신입 학부 연구생: 이선우, 박혜정, 조재혁" }
 ];
 
