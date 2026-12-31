@@ -52,6 +52,7 @@ const PAPERS = [
 
   {
     year: 2025,
+    before: true,
     title: "Unfolding of the Villin Headpiece Domain: Revealing Structural Heterogeneity with Time-Resolved X-ray Solution Scattering and Markov State Modeling",
     authors: "Adam K. Nijhawan, Arnold M. Chan, Madeline B. Ho, Changmin Lee, Irina Kosheleva, Lin X. Chen*, Kevin L. Kohlstedt*",
     journal: "ChemPhysChem 2025, e202500049.",
