@@ -50,7 +50,7 @@ if (papers) {
     `<h2>Before INU</h2>` + paperList(PAPERS.filter(isBefore));
 }
 
-/* News page: photos are optional */
+/* News page */
 const allnews = document.querySelector("#allnews");
 if (allnews) {
   allnews.innerHTML = NEWS.map(n => {
@@ -62,4 +62,15 @@ if (allnews) {
       <div class="photos">${photos}</div>
     </div></section>`;
   }).join("");
+}
+
+/* Members page */
+const students = document.querySelector("#students");
+if (students) {
+  students.innerHTML = STUDENTS.map(s =>
+    `<div>` +
+    (s.photo ? `<img src="img/${s.photo}" alt="${s.name}">` : "") +
+    `<h3>${s.name}<span class="en">${s.en}</span></h3>
+     <small>${s.since} -</small></div>`
+  ).join("");
 }
