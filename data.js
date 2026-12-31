@@ -10,7 +10,11 @@ const LAB = ["Changmin Lee", "Hyejeong Park"];
 
 /* News */
 const NEWS = [
-  { date: "2026.08.24-26", text: "고려대학교 세종캠퍼스 실험 출장" },
+  { 
+    date: "2026.08.24-26", 
+    text: "고려대학교 세종캠퍼스 실험 출장",
+    photos: ["sejong1.jpg", "sejong2.jpg"
+  },
   { date: "2026.07.14-17", text: "포항 실험 출장" },
   { date: "2026.06.22-24", text: "2026 물리화학분과회 출장" },
   {
