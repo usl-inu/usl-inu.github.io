@@ -1,5 +1,6 @@
 /* Menu */
 const MENU = [
+  { name: "Members", link: "/members" },
   { name: "News", link: "/news" },
   { name: "Publications", link: "/publications" },
   { name: "Contact", link: "/contact" }
@@ -156,4 +157,13 @@ const PAPERS = [
     journal: "J. Phys. Chem. A 2019, 123 (32), 6904-6910.",
     link: "https://pubs.acs.org/doi/full/10.1021/acs.jpca.9b05613"
   }
+];
+
+/* Students */
+const STUDENTS = [
+  { name: "이선우", en: "Seonwoo Lee", since: "2025.07", photo: "student.jpg" },
+  { name: "박혜정", en: "Hyejeong Park", since: "2025.07", photo: "student.jpg" },
+  { name: "고승우", en: "Seungwoo Ko", since: "2026.05", photo: "student.jpg" },
+  { name: "곽재원", en: "Jaewon Kwak", since: "2026.05", photo: "student.jpg" },
+  { name: "채현지", en: "Hyunji Chae", since: "2026.05", photo: "student.jpg" }
 ];
