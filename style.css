@@ -292,3 +292,32 @@ small b {
   color: white;
   text-decoration: none;
 }
+
+/* research page */
+.intro,
+.topic {
+  grid-column: 1 / -1;
+}
+
+.intro img {
+  height: auto;
+  margin-top: 24px;
+}
+
+.topic {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 48px;
+  align-items: center;
+  padding-top: 40px;
+  border-top: 1px solid #dfe2e6;
+}
+
+.topic img {
+  height: 270px;
+  object-fit: contain;
+}
+
+.intro small {
+  margin-top: 8px;
+}
