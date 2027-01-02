@@ -321,3 +321,9 @@ small b {
 .intro small {
   margin-top: 8px;
 }
+
+.english p {
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #5b616b;
+}
