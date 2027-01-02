@@ -17,7 +17,7 @@ header {
   justify-content: space-between;
   align-items: center;
   background: var(--blue);
-  padding: 24px 6%;
+  padding: 24px max(6%, calc(50% - 600px));
 }
 
 header a {
@@ -76,7 +76,7 @@ main {
   display: grid;
   grid-template-columns: 1fr 1.7fr;
   gap: 40px 72px;
-  padding: 48px 6% 72px;
+  padding: 48px max(6%, calc(50% - 600px)) 72px;
 }
 
 h1 {
